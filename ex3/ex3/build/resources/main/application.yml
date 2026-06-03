@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/milk_tea_order?createDatabaseIfNotExist=true
+    username: root
+    password: mbmbjk12
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: "1234567890123456789012345678901234567890123456789012345678901234"
+  expiration: 3600000
